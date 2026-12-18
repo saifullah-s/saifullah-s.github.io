@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Saifullah Shoaib</title>
+  <meta name="description" content="Selected projects in applied AI, data engineering, research software and computing infrastructure.">
+  <meta property="og:title" content="Projects | Saifullah Shoaib">
+  <meta property="og:description" content="Selected projects in applied AI, data engineering, research software and computing infrastructure.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header"><div class="wrap nav"><a class="brand" href="index.html">Saifullah Shoaib</a><img class="header-basmalah" src="assets/Bismillah.svg" alt="بسم الله الرحمن الرحيم" lang="ar"><nav aria-label="Primary navigation"><a href="index.html">About Me</a><a href="research.html">AI Research</a><a href="projects.html" aria-current="page">Projects</a><a href="career.html">Career Timeline</a><a href="publications.html">Publications</a><a class="resume-control resume-control-header" href="assets/documents/saifullah-shoaib-resume.pdf" target="_blank" rel="noopener" aria-label="Resume PDF (opens in a new tab)" title="Open resume PDF in a new tab"><svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="16" height="16"><path d="M10 2.5v9m0 0 3.5-3.5M10 11.5 6.5 8M3 13v3.5h14V13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Resume</span></a></nav></div></header>
+  <main id="main" class="wrap projects-page">
+  <section class="projects-intro">
+    <h1>Projects</h1>
+    <p class="headline">Transforming complex problems into practical computational solutions.</p>
+    <p class="projects-lead">I combine artificial intelligence, data science, and software development to solve practical research and engineering problems. My work spans developing AI applications, building large-scale data pipelines, creating analytical software, and establishing computing infrastructure to support demanding computational workflows.</p>
+    <nav class="projects-jump" aria-label="Project categories"><a href="#applied">Applied AI<span aria-hidden="true"> ↓</span></a><a href="#data">Data Science &amp; Engineering<span aria-hidden="true"> ↓</span></a><a href="#software">Personal Software<span aria-hidden="true"> ↓</span></a><a href="#systems">Infrastructure<span aria-hidden="true"> ↓</span></a></nav>
+  </section>
+  <section class="projects-domain" id="applied">
+    <h2>Applied AI &amp; Machine Learning</h2>
+    <div class="projects-grid">
+      <article class="projects-entry">
+        <p class="projects-tech">PyTorch · FastAPI · Docker</p>
+        <h3>Image Detection Inference Service</h3>
+        <p>Adapted a PyTorch image classifier into a FastAPI prediction service and packaged it with Docker for local container execution. Future work includes exploring cloud deployment on AWS using Fargate, EC2, and Lambda.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">LangChain · Chroma · OpenAI API</p>
+        <h3>Retrieval-Augmented Question Answering</h3>
+        <p>Implemented a retrieval-augmented generation workflow combining vector search over an indexed document collection with LLM-based answer generation.</p>
+      </article>
+    </div>
+  </section>
+  <section class="projects-domain" id="data">
+    <h2>Data Science &amp; Data Engineering</h2>
+    <div class="projects-grid">
+      <article class="projects-entry">
+        <p class="projects-tech">Data Management · REST APIs · ETL · Streamlit · Data Visualization</p>
+        <h3>BBS Faculty Data Integration &amp; Analytics</h3>
+        <p>Developed end-to-end data pipelines to collect, clean, integrate, and reconcile faculty records from multiple institutional and external data sources. Built interactive dashboards and analytical tools to explore integrated datasets, compare research metrics, and visualize institutional research activity.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">SQL · DuckDB · Parquet · Big Data</p>
+        <h3>OpenAlex Large-Scale Data Processing</h3>
+        <p>Established a local analytical environment for querying a ~800 GB OpenAlex data snapshot (imagine managing a local copy of the entire Google Scholar database). Developed efficient data processing workflows using DuckDB, SQL, and Parquet to query, filter, extract, and aggregate large-scale scholarly data for statistical analysis.
+</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">MongoDB · NoSQL · Database Design · Data Management · Data Validation</p>
+        <h3>CEFA Research Database Management</h3>
+        <p>Designed and implemented a MongoDB database architecture integrating over 40,000 documents across four related collections (very complex dataset with multiple nested structures). Developed workflows for data migration, integration, querying, and integrity validation to manage research data and support downstream analytical requirements.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">Docker · Web Scraping · Workflow Orchestration · Data Collection</p>
+        <h3>Parallelized Data Acquisition Pipeline</h3>
+        <p>Engineered and tested a containerized data acquisition pipeline using 10 parallel Docker workers to collect faculty research records from online scholarly sources. Orchestrated worker execution, monitored data acquisition, and managed the resulting datasets.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">NumPy · PyTorch · GPU Computing · Big Data</p>
+        <h3>HCS: Large-Scale Neural Activation Processing</h3>
+        <p>Developed a computational pipeline to extract and process neural network activations from over 89,000 images. Combined batched GPU inference with NumPy memory-mapped arrays to efficiently manage approximately 655 GB of high-dimensional numerical data within limited system memory.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">R · ShinyApps · Web Applications · Data Privacy · Cloud Deployment</p>
+        <h3><em>Scholarly</em> — R Shiny Webapp</h3>
+        <p>Extended an interactive R Shiny application for institutional research data processing and analysis, managing software dependencies and deployment to shinyapps.io. Enhanced analytical functionality, optimized memory management, and improved application reliability.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">Data Science · Exploratory Data Analysis · Data Quality · Statistical Analysis · NLP</p>
+        <h3>GS/OA/Scopus: Bibliometric Database Comparison</h3>
+        <p>Investigate differences in data coverage, completeness, consistency, and semantic quality across Google Scholar, Scopus, and OpenAlex. Develop statistical and NLP-based evaluation methods to investigate how differences between data sources influence downstream research and analytical results.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">Statistical Modeling · Regression Analysis · Data Visualization</p>
+        <h3>Community Engagement: Statistical Analysis of Scholarly Outcomes</h3>
+        <p>Developed statistical models to investigate relationships between community engagement, scholarly impact, and academic career outcomes. Applied regression analysis, fixed-effects models, and longitudinal data analysis to identify patterns, quantify associations, and visualize findings across researcher-level and publication-level datasets.</p>
+      </article>
+    </div>
+  </section>
+  <section class="projects-domain" id="software">
+    <h2>Personal Projects</h2>
+    <div class="projects-grid">
+      <article class="projects-entry">
+        <p class="projects-tech">Streamlit · SQLite · Plotly</p>
+        <h3>Time Tracker</h3>
+        <p>Built a local activity-tracking application with transactional database updates, editable time records and interactive daily and weekly visualizations.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">Markdown · Git · Codex</p>
+        <h3>Career Knowledge Base</h3>
+        <p>Organized a private, version-controlled technical and career knowledge base, combining structured documentation with human-directed AI-assisted research and maintenance.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">Flask · OpenAI API · Pygame · Speech Recognition · Cloud Deployment</p>
+        <h3>Arabic Language Learning Applications</h3>
+        <p>Developed three complementary language learning applications: an LLM-powered translation assistant hosted on Render, an interactive Arabic vocabulary game, and a speech-enabled vocabulary reminder tool. Integrated AI services, web development, and interactive multimedia to support personalized language learning.</p>
+      </article>
+    </div>
+  </section>
+  <section class="projects-domain" id="systems">
+    <h2>Computing Infrastructure</h2>
+    <div class="projects-grid">
+      <article class="projects-entry">
+        <p class="projects-tech">GPU Computing · RTX 5070 Ti · RTX 3090</p>
+        <h3>GPU Research Workstations</h3>
+        <p>Designed, assembled, and configured two custom GPU workstations for machine learning research, addressing hardware compatibility, GPU memory requirements, and Linux software environments to support computationally intensive experiments.</p>
+      </article>
+      <article class="projects-entry">
+        <p class="projects-tech">Linux · systemd · Tailscale · Remote Computing</p>
+        <h3>Personal Linux Server</h3>
+        <p>Configured and maintain a Linux server providing a persistent computing environment for remote software development and automated workflows. Implemented private remote access, scheduled background services, and automated notification delivery.</p>
+      </article>
+    </div>
+    <article class="projects-entry lab-featured">
+      <h3>Personal AI Research Lab</h3>
+      <figure class="lab-figure">
+        <a href="assets/projects/personal-ai-research-lab.webp" target="_blank" rel="noopener" aria-label="Open the full-resolution personal AI research lab photograph in a new tab">
+          <img src="assets/projects/personal-ai-research-lab.webp" alt="Personal AI research lab showing two custom-built GPU workstations, multiple monitors and a software development environment." width="2048" height="1536" loading="lazy" decoding="async">
+        </a>
+        <figcaption><a href="assets/projects/personal-ai-research-lab.webp" target="_blank" rel="noopener">Click image to enlarge</a></figcaption>
+      </figure>
+      <div class="lab-workstations">
+        <section class="lab-spec-panel" aria-labelledby="lab-workstation-one">
+          <h4 id="lab-workstation-one">Workstation 1</h4>
+          <dl class="lab-spec-list">
+            <div><dt>CPU</dt><dd>AMD Ryzen 9 5950X</dd></div>
+            <div><dt>GPU</dt><dd><strong>ASUS RTX 5070 Ti (16 GB)</strong></dd></div>
+            <div><dt>Motherboard</dt><dd>MSI MAG B550 Tomahawk</dd></div>
+            <div><dt>RAM</dt><dd>64 GB DDR4-3600</dd></div>
+            <div><dt>Storage</dt><dd>Samsung 990 EVO Plus (2 TB + 4 TB)</dd></div>
+            <div><dt>PSU</dt><dd>MSI A750GL (750 W, 80+ Gold)</dd></div>
+            <div><dt>Case</dt><dd>Corsair 3000D Airflow</dd></div>
+            <div><dt>Cooling</dt><dd>Thermalright Peerless Assassin 120 SE</dd></div>
+            <div><dt>OS</dt><dd>Ubuntu Linux</dd></div>
+          </dl>
+        </section>
+        <section class="lab-spec-panel" aria-labelledby="lab-workstation-two">
+          <h4 id="lab-workstation-two">Workstation 2</h4>
+          <dl class="lab-spec-list">
+            <div><dt>CPU</dt><dd>AMD Ryzen 7 2700X</dd></div>
+            <div><dt>GPU</dt><dd><strong>EVGA RTX 3090 (24 GB)</strong></dd></div>
+            <div><dt>Motherboard</dt><dd>Gigabyte GA-AB350M-D3H</dd></div>
+            <div><dt>RAM</dt><dd>64 GB DDR4-3600</dd></div>
+            <div><dt>Storage</dt><dd>Crucial P310 (1 TB)</dd></div>
+            <div><dt>PSU</dt><dd>MSI A750GL (750 W, 80+ Gold)</dd></div>
+            <div><dt>Case</dt><dd>DIYPC ARGB-Q3 V2</dd></div>
+            <div><dt>Cooling</dt><dd>ID-COOLING SE-214-XT ARGB</dd></div>
+            <div><dt>OS</dt><dd>Ubuntu Linux</dd></div>
+          </dl>
+        </section>
+      </div>
+      <div class="lab-supporting">
+        <section class="lab-spec-panel lab-server-panel" aria-labelledby="lab-home-server">
+          <h4 id="lab-home-server">Home Server</h4>
+          <p class="lab-server-note">Not pictured</p>
+          <p class="lab-server-model">HP ProDesk 405 G8 Desktop Mini</p>
+          <dl class="lab-spec-list lab-server-specs">
+            <div><dt>CPU</dt><dd>AMD Ryzen 5 PRO 5650GE</dd></div>
+            <div><dt>RAM</dt><dd>16 GB DDR4</dd></div>
+            <div><dt>Storage</dt><dd>512 GB SSD</dd></div>
+            <div><dt>OS</dt><dd>Ubuntu Linux</dd></div>
+          </dl>
+        </section>
+      </div>
+    </article>
+  </section>
+  <p class="projects-related">For the scientific questions, experimental methods and findings behind my research, see <a href="research.html">AI Research</a>.</p>
+</main>
+  <footer class="wrap footer">
+    <span class="footer-identity">Saifullah Shoaib · AI/ML Researcher</span>
+    <nav class="footer-links" aria-label="Professional links">
+      <a href="https://www.linkedin.com/in/saifullah-shoaib">LinkedIn</a>
+      <a href="mailto:saifullah.b.shoaib@gmail.com">Email</a>
+    </nav>
+  </footer>
+</body>
+</html>
